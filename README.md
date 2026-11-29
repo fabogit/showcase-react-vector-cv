@@ -1,4 +1,4 @@
-# showcase-react-vector-cv
+# react-vector-cv
 
 > A modular, high-performance curriculum vitae platform built with React 19, TypeScript, and Vite, featuring a dual vector rendering pipeline that pairs deterministic Rust-powered Typst PDF precompilation with browser-native print stylesheets.
 
@@ -10,7 +10,7 @@
 
 ## 📌 Architecture & Overview
 
-`react-cv` is engineered as a zero-compromise, data-driven curriculum vitae and digital portfolio platform. Departing from traditional approaches that couple structured resume data with hardcoded JSX or rely on client-side rasterizers (such as `html2canvas` or `jsPDF`), the project implements a decoupled, dual-target vector generation architecture.
+`react-vector-cv` is engineered as a zero-compromise, data-driven curriculum vitae and digital portfolio platform. Departing from traditional approaches that couple structured resume data with hardcoded JSX or rely on client-side rasterizers (such as `html2canvas` or `jsPDF`), the project implements a decoupled, dual-target vector generation architecture.
 
 The architecture serves two complementary delivery channels from a unified domain schema:
 1. **Interactive Web Application:** An accessible, responsive React 19 single-page application featuring dynamic system/light/dark theming, zero-dependency bilingual localization (`Italiano` ↔ `English`), and native browser print styles calibrated with CSS Paged Media rules (`@media print`).
@@ -70,7 +70,7 @@ The architecture serves two complementary delivery channels from a unified domai
 ### Directory Structure
 
 ```
-react-cv/
+react-vector-cv/
 ├── .oxfmtrc.json                    # Oxfmt configuration
 ├── .oxlintrc.json                   # Oxlint rules and overrides
 ├── docs/
